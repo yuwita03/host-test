@@ -19,7 +19,7 @@ export default function Left() {
               "/svg/bootstrap.svg",
             ].map((src, img) => (
               <div key={img} className="w-10 flex items-center justify-center">
-                <img src={src} alt="" className="w-full h-full object-contain" />
+                <img src={`/host-test${src}`} alt="" className="w-full h-full object-contain" />
               </div>
             ))}
           </div>
