@@ -10,18 +10,22 @@ export default function Left() {
         <div className="mt-10">
           <h1>Frameworks</h1>
           <div className="flex flex-wrap gap-6 mt-2">
-            {[
-              "/svg/reactjs.svg",
-              "/svg/laravel2.svg",
-              "/svg/mongodb.svg",
-              "/svg/mysql-icon.svg",
-              "/svg/tailwind.svg",
-              "/svg/bootstrap.svg",
-            ].map((src, img) => (
-              <div key={img} className="w-10 flex items-center justify-center">
-                <img src={`/host-test${src}`} alt="" className="w-full h-full object-contain" />
-              </div>
-            ))}
+{[
+  "reactjs.svg",
+  "laravel2.svg",
+  "mongodb.svg",
+  "mysql-icon.svg",
+  "tailwind.svg",
+  "bootstrap.svg",
+].map((src, i) => (
+  <div key={i} className="w-10 flex items-center justify-center">
+    <img
+      src={`${import.meta.env.BASE_URL}svg/${src}`}
+      alt=""
+      className="w-full h-full object-contain"
+    />
+  </div>
+))}
           </div>
         </div>
 
