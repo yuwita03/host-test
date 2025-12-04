@@ -33,9 +33,9 @@ export default function Left() {
           <h1>App for Design</h1>
           <div className="flex flex-wrap gap-6 mt-2">
             {[
-              "/svg/illustrator.svg",
-              "/svg/photoshop.svg",
-              "/svg/figma.svg",
+              "svg/illustrator.svg",
+              "svg/photoshop.svg",
+              "svg/figma.svg",
             ].map((src, img) => (
               <div key={img} className="w-10 flex items-center justify-center">
                 <img src={src} alt="" className="h-full w-full object-contain" />
